@@ -1,0 +1,5 @@
+../Drivers/ESP001.h:85:10:bool ESP001::isClientConnected() const	16	static
+../Drivers/ESP001.h:86:10:bool ESP001::isReady() const	16	static
+../Drivers/ESP001.h:93:13:uint8_t ESP001::getClientLinkID() const	16	static
+../Aplicacion/ProtocolFSM.cpp:13:1:ProtocolFSM::ProtocolFSM(ESP001&)	16	static
+../Aplicacion/ProtocolFSM.cpp:24:6:virtual void ProtocolFSM::handler()	32	static

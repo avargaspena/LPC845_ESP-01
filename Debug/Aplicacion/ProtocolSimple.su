@@ -1,0 +1,8 @@
+../Aplicacion/ProtocolSimple.cpp:9:1:ProtocolSimple::ProtocolSimple()	16	static
+../Aplicacion/ProtocolSimple.cpp:15:6:void ProtocolSimple::receiveByte(char)	24	static
+../Aplicacion/ProtocolSimple.cpp:45:6:void ProtocolSimple::handleFrame(const char*)	32	static
+../Aplicacion/ProtocolSimple.cpp:57:6:void ProtocolSimple::process()	16	static
+../Aplicacion/ProtocolSimple.cpp:62:13:void intTo3(int, char*)	16	static
+../Aplicacion/ProtocolSimple.cpp:71:6:void ProtocolSimple::sendFrame(int, int)	64	static
+../Aplicacion/ProtocolSimple.cpp:82:6:void ProtocolSimple::uartWrite(const char*)	16	static
+../Aplicacion/ProtocolSimple.cpp:94:6:void ProtocolSimple::onFrameDecoded(int, int)	24	static
